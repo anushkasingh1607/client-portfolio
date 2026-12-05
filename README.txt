@@ -1,21 +1,20 @@
-ANUSHKA SINGH — CLIENT PORTFOLIO
+ANUSHKA SINGH — CLIENT PORTFOLIO REFRESH
 
-Files:
-- index.html — page content
-- style.css — responsive styling
-- script.js — mobile navigation and current year
+This ZIP contains a complete replacement for the existing client-portfolio GitHub Pages repository.
 
-Preview locally:
-Open index.html in a browser.
+FILES
+- index.html
+- style.css
+- script.js
+- assets/juniper-bean-homepage.jpg
 
-Publish using GitHub Pages:
-1. Create a new public repository (for example: client-portfolio).
-2. Upload all three files to the repository root.
-3. Open Settings > Pages.
-4. Choose Deploy from a branch, select main and /(root), then Save.
-5. Wait for GitHub Pages to publish the site.
+PUBLISHING / REPLACEMENT
+1. Download and extract this ZIP.
+2. In the existing client-portfolio GitHub repository, upload/replace index.html, style.css and script.js in the repository root.
+3. Upload the assets folder and its juniper-bean-homepage.jpg file, preserving the folder path.
+4. Commit the changes to the main branch.
+5. Refresh the published portfolio with Ctrl+Shift+R.
 
-Before publishing:
-- Confirm the contact email in index.html is the email you want clients to use.
-- Test the three live project links and source-code links.
-- The services are deliberately limited to frontend websites and lightweight JavaScript. Do not promise backend, payment processing or complex e-commerce work unless you can deliver it.
+The portfolio preserves the existing project links, service descriptions, About section, email contact and responsive navigation. The Juniper & Bean project uses the supplied actual homepage screenshot as its large preview and is explicitly labelled a self-initiated fictional concept.
+
+Check all links and the image after deployment. The screenshot is a portfolio preview, not a live interactive embed.
